@@ -1,0 +1,100 @@
+/* frontend/src/index.css */
+
+/* Global Resets and Variables */
+:root {
+  /* Define a primary brand color (e.g., for accents) */
+  --color-primary: #00bcd4; /* Cyan/Teal */
+  --color-text-light: #f8f8f8;
+  --color-background-dark: #121212; /* Very dark background */
+  --color-card-dark: #1e1e1e; /* Slightly lighter card background */
+  --color-border: #333;
+  --font-stack: 'Segoe UI', Roboto, Arial, sans-serif;
+  font-size: 16px;
+}
+
+/* Base Body Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-stack);
+  background-color: var(--color-background-dark);
+  color: var(--color-text-light);
+  
+  /* Ensure content is vertically and horizontally centered */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Align content to the top */
+  min-height: 100vh;
+}
+
+/* Main App Container */
+#root {
+  width: 100%;
+  max-width: 1000px; /* Wider container for a modern feel */
+  padding: 40px 20px;
+  box-sizing: border-box; /* Include padding in element's total width/height */
+}
+
+/* Typography Enhancements */
+h1 {
+  color: var(--color-primary);
+  font-size: 2.5em;
+  font-weight: 700;
+  margin-bottom: 0.5em;
+  text-align: center;
+}
+
+h2 {
+  color: var(--color-text-light);
+  font-size: 1.8em;
+  font-weight: 500;
+  margin-top: 0.5em;
+  text-align: center;
+}
+
+p {
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* Utility Class for Primary Color Text (for emphasis) */
+.primary-text {
+  color: var(--color-primary);
+}
+
+/* Input and Button Base Styles (for a consistent look) */
+input[type="text"], button {
+  font-family: var(--font-stack);
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-size: 1em;
+  transition: all 0.2s ease-in-out;
+}
+
+input[type="text"] {
+  background-color: var(--color-card-dark);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-light);
+}
+
+button {
+  background-color: var(--color-primary);
+  color: var(--color-background-dark); /* Dark text on bright button */
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover:not(:disabled) {
+  background-color: #00a0b5; /* Slightly darker on hover */
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Remove margin from the last child of any div for clean spacing */
+div > *:last-child {
+  margin-bottom: 0;
+}
